@@ -1,3 +1,3 @@
 # Sales_Logistics-Analytics_Report
-Аналітичний проєкт про прибутковість, продуктовий мікс, канали продажів, географічну ефективність, логістику та стратегічні бізнес-рекомендації.
-[📄 Читати повний звіт у форматі PDF](./Sales_Logistics_Analytics_Report_UA.pdf)
+An analytical project on profitability, product mix, sales channels, geographic efficiency, logistics, and strategic business recommendations.
+[📄 Read Full Report in PDF](./Sales_Logistics_Analytics_Report_UA.pdf)
